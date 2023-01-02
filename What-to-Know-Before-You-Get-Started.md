@@ -1,3 +1,4 @@
+## Things to Think About First
 ### Hardware
 Embedded Flutter can run on most any modern hardware. Raspberry Pi is the most common default board, but as of the time of writing, they are hard to get and the Raspberry Pi is much slower than the newer boards like the ones with the RK3588. Other options include x64 based hardware, other ARM boards like Orange Pi, Rock Pi, Nano Pi, and NXP i.MX platforms.
 
