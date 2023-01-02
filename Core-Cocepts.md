@@ -7,3 +7,6 @@
 * Wayland - A protocol for a Window Manager. This defines the interaction between an application and the Window Manager.
 * Weston - A Window Manager that implements the Wayland protocol.
 * X11 - The old standard for Window Managment. Don't use this.
+
+* OpenGL - The industry standard for graphics. This is being replaced by Vulcan.
+* Vulcan -  Vulkan is a next generation graphics and compute API that provides high-efficiency, cross-platform access to modern GPUs used in PCs, consoles, mobile phones and embedded platforms. (Taken from their website)
