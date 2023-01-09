@@ -6,11 +6,13 @@ For Podman, in local.conf add:
 Once the image is running, the container can be run as a daemon with:
 
 ```
+podman volume create timscaledb-data
 podman pull timescale/timescaledb:latest-pg14
 
-podman run -d --name timescaledb -p 5432:5432 -e POSTGRES_PASSWORD=password timescale/timescaledb:latest-pg14
+podman run -d --name timescaledb -p 5432:5432 -e POSTGRES_PASSWORD=password -e PGDATA=/var/lib/postgresql/data/pgdata -v timescaledb-data:/var/lib/postgresql/data timescale/timescaledb:latest-pg14
 
 podman generate systemd --new --files --name timescaledb
 
 mv container-timescaledb.service /etc/systemd/system/
+systemctl enable container-timescaledb.service
 ```
