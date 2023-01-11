@@ -1,5 +1,7 @@
 For applications without a Yocto recipe and that are complex like TimescaleDb, docker / podman can be used with the meta-virtualization layer.
 
+(Timescale now has a bitbake layer at https://github.com/johncharris/meta-timescaledb)
+
 For Podman, in local.conf add:
 `IMAGE_INSTALL:append = " podman "`
 
